@@ -4,6 +4,18 @@
   <ion-grid class="ion-padding">
     <ion-row class="ion-justify-content-center">
       <ion-col size-xs="10">
+        <p>
+          <strong>
+            To request open session recordings or other materials, or if you
+            have any trouble accessing meeting materials linked on this page,
+            please reach out to
+            <a href="mailto:boardmeetings@mapcsdc.org">boardmeetings@mapcsdc.org</a>
+          </strong>
+        </p>
+      </ion-col>
+    </ion-row>
+    <ion-row class="ion-justify-content-center">
+      <ion-col size-xs="10">
         <ion-text>
           <h3>School Year 2026-2027 Monument Academy Board Meeting Dates:</h3>
         </ion-text>
@@ -60,6 +72,16 @@
       <ion-col>
         <app-board-meetings meetingName="Meeting Details" [boardMeetings]="boardMeetings"></app-board-meetings>
         <app-board-meetings meetingName="Archived meetings" [boardMeetings]="archivedMeetings"></app-board-meetings>
+        <!-- Some Zoom recordings are too big to upload, so they live in this Google Drive folder. -->
+        <ion-button
+                color="primary"
+                href="https://drive.google.com/drive/folders/1C23F--S0WFbkPyuZ6pRPu94GeIyullm1?usp=drive_link"
+                target="_blank"
+                rel="nofollow"
+        >
+          <ion-icon slot="start" name="recording-outline"></ion-icon>
+          Board Meeting Recordings
+        </ion-button>
       </ion-col>
     </ion-row>
   </ion-grid>
